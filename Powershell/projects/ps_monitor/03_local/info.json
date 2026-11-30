@@ -1,0 +1,12 @@
+{
+    "server-name": "localhost",
+    "output-path": "C:\\temp",
+    "services": [
+        "Spooler",
+        "W32Time",
+        "WinRM",
+        "EventLog",
+        "LanmanServer",
+        "Dnscache"
+    ]
+}

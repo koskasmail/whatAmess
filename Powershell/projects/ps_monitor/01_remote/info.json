@@ -1,0 +1,11 @@
+{
+    "server-name": "kessler-yaron",
+    "services": [
+        "Spooler",
+        "W32Time",
+        "WinRM",
+        "EventLog",
+        "LanmanServer",
+        "Dnscache"
+    ]
+}

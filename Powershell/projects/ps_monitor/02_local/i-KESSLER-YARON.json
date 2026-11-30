@@ -1,0 +1,73 @@
+﻿{
+    "server-name":  "KESSLER-YARON",
+    "date":  "2026/11/30",
+    "time":  "11:39:23",
+    "connection":  "Local",
+    "error":  null,
+    "services":  [
+                     {
+                         "name":  "Spooler",
+                         "display-name":  "Print Spooler",
+                         "exists":  true,
+                         "status":  "Running",
+                         "active":  true
+                     },
+                     {
+                         "name":  "W32Time",
+                         "display-name":  "Windows Time",
+                         "exists":  true,
+                         "status":  "Running",
+                         "active":  true
+                     },
+                     {
+                         "name":  "WinRM",
+                         "display-name":  "Windows Remote Management (WS-Management)",
+                         "exists":  true,
+                         "status":  "Stopped",
+                         "active":  false
+                     },
+                     {
+                         "name":  "EventLog",
+                         "display-name":  "Windows Event Log",
+                         "exists":  true,
+                         "status":  "Running",
+                         "active":  true
+                     },
+                     {
+                         "name":  "LanmanServer",
+                         "display-name":  "Server",
+                         "exists":  true,
+                         "status":  "Running",
+                         "active":  true
+                     },
+                     {
+                         "name":  "Dnscache",
+                         "display-name":  "DNS Client",
+                         "exists":  true,
+                         "status":  "Running",
+                         "active":  true
+                     }
+                 ],
+    "cpu":  {
+                "processor-name":  "Intel(R) Core(TM) i3-1005G1 CPU @ 1.20GHz",
+                "processors":  1,
+                "usage-percent":  91,
+                "status":  "Critical"
+            },
+    "memory":  {
+                   "total-mb":  12025.45,
+                   "free-mb":  981.39,
+                   "used-mb":  11044.05,
+                   "usage-percent":  91.84
+               },
+    "storage":  [
+                    {
+                        "drive":  "C:",
+                        "volume-name":  "OS",
+                        "total-mb":  242426.32,
+                        "free-mb":  37320.54,
+                        "used-mb":  205105.77,
+                        "usage-percent":  84.61
+                    }
+                ]
+}

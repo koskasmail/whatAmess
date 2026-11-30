@@ -1,0 +1,17 @@
+{
+    "server-name": "localhost",
+    "output-path": "C:\\temp",
+    "cpu-sample-seconds": 1,
+    "services": [
+        "Spooler",
+        "W32Time",
+        "WinRM",
+        "EventLog",
+        "LanmanServer",
+        "Dnscache",
+        "BITS",
+        "Schedule",
+        "Themes",
+        "WSearch"
+    ]
+}

@@ -1,0 +1,50 @@
+PowerShell Extension v2025.4.0
+Copyright (c) Microsoft Corporation.
+
+https://aka.ms/vscode-powershell
+Type 'help' to get help.
+
+PS C:\Users\yaron\web_workspace\koskasmail\whatAmess> 
+PS C:\Users\yaron\web_workspace\koskasmail\whatAmess> . 'C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1'
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:142 char:20
++             display-name = $DisplayName
++                    ~
+Missing '=' operator after key in hash literal.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:156 char:18
++         processor-name = $CPU[0].Name
++                  ~
+Missing '=' operator after key in hash literal.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:177 char:14
++         total-mb = Convert-ToMB $TotalMemory
++              ~
+Missing '=' operator after key in hash literal.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:187 char:12
++     foreach ($Disk in $Disks) {
++            ~
+Missing '=' operator after key in hash literal.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:214 char:11
++     server-name = $ServerName
++           ~
+Missing '=' operator after key in hash literal.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:231 char:8
++ $Report |
++        ~
+Missing '=' operator after key in hash literal.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:231 char:8
++ $Report |
++        ~
+The hash literal was incomplete.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:286 char:1
++ 
+The hash literal was incomplete.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:119 char:48
++     foreach ($ServiceName in $ServicesToCheck) {
++                                                ~
+Missing closing '}' in statement block or type definition.
+At C:\Users\yaron\web_workspace\koskasmail\whatAmess\Powershell\projects\ps_monitor\01\ServerMonitor.ps1:115 char:20
++ if ($ConnectionOK) {
++                    ~
+Missing closing '}' in statement block or type definition.
+    + CategoryInfo          : ParserError: (:) [], ParseException
+    + FullyQualifiedErrorId : MissingEqualsInHashLiteral
+ 

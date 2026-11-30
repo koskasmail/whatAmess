@@ -1,0 +1,11 @@
+{
+    "server-name": "localhost",
+    "services": [
+        "Spooler",
+        "W32Time",
+        "WinRM",
+        "EventLog",
+        "LanmanServer",
+        "Dnscache"
+    ]
+}
