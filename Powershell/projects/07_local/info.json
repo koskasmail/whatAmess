@@ -1,0 +1,9 @@
+{
+    "server-name": "localhost",
+    "output-path": "C:\\temp",
+    "cpu-sample-seconds": 1,
+    "services": [
+        "Brave",
+        "firfox"
+    ]
+}
