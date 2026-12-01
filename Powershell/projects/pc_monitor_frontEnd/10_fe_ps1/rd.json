@@ -1,0 +1,13 @@
+{
+    "title": "Server Monitor Dashboard",
+    "reports": [
+        {
+            "label": "Main Workstation",
+            "file": "01.json"
+        },
+        {
+            "label": "App Server",
+            "file": "02.json"
+        }
+    ]
+}
