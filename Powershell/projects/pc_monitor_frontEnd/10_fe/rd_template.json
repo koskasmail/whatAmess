@@ -1,0 +1,13 @@
+{
+    "title": "Server Monitor Dashboard",
+    "reports": [
+        {
+            "label": "Main Workstation",
+            "file": "i-DESKTOP-01.json"
+        },
+        {
+            "label": "App Server",
+            "file": "i-APPSRV-01.json"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Server Monitor Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-dot"></div>
+            <div>
+                <h1 id="dashboardTitle">Server Monitor Dashboard</h1>
+                <p class="subtitle">Local JSON Telemetry &amp; Service Health</p>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="reloadBtn" class="btn btn-primary" title="Reload rd.json and active report">
+                ↻ Refresh
+            </button>
+            <label class="btn btn-secondary" title="Load rd.json and i-*.json files manually if opening via file://">
+                📂 Load Local JSONs
+                <input id="filePicker" type="file" accept=".json" multiple hidden />
+            </label>
+        </div>
+    </header>
+
+    <nav id="tabsBar" class="tabs-bar" aria-label="Server Tabs"></nav>
+
+    <main id="dashboardContent" class="container">
+        <div class="empty-state">Loading <code>rd.json</code>...</div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
