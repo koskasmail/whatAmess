@@ -1,0 +1,81 @@
+﻿{
+    "server-name":  "KESSLER-YARON",
+    "date":  "2026/12/22",
+    "time":  "12:12:30",
+    "connection":  "Local computer only",
+    "operating-system":  {
+                             "caption":  "Microsoft Windows 11 Home",
+                             "version":  "10.0.26300",
+                             "build-number":  "26300",
+                             "architecture":  "64-bit",
+                             "last-boot-time":  "2026-12-22 11:13:07",
+                             "uptime-hours":  0.99
+                         },
+    "cpu":  {
+                "used-percent":  65
+            },
+    "memory":  {
+                   "total-mb":  12.03,
+                   "used-mb":  8.63,
+                   "free-mb":  3.4,
+                   "used-percent":  71.76
+               },
+    "services":  [
+                     {
+                         "name":  "Appinfo",
+                         "display-name":  "Application Information",
+                         "exists":  true,
+                         "status":  "Running",
+                         "active":  true,
+                         "start-mode":  "Manual",
+                         "start-account":  "LocalSystem",
+                         "process-id":  4680,
+                         "process-name":  "svchost",
+                         "process-path":  null,
+                         "cpu-percent":  null,
+                         "memory-mb":  16.38,
+                         "memory-percent":  0.1362,
+                         "private-memory-mb":  2.91,
+                         "threads":  6,
+                         "handles":  272,
+                         "matched-search-words":  [
+                                                      "Appinfo"
+                                                  ]
+                     },
+                     {
+                         "name":  "brave",
+                         "display-name":  "שירות ‏עדכון Brave (brave)",
+                         "exists":  true,
+                         "status":  "Stopped",
+                         "active":  false,
+                         "start-mode":  "Auto",
+                         "start-account":  "LocalSystem",
+                         "process-id":  null,
+                         "process-name":  null,
+                         "process-path":  null,
+                         "cpu-percent":  null,
+                         "memory-mb":  null,
+                         "memory-percent":  null,
+                         "private-memory-mb":  null,
+                         "threads":  null,
+                         "handles":  null,
+                         "matched-search-words":  [
+                                                      "Brave"
+                                                  ]
+                     }
+                 ],
+    "storage":  [
+                    {
+                        "drive":  "C:",
+                        "volume-name":  "OS",
+                        "file-system":  "NTFS",
+                        "total-mb":  242426.32,
+                        "used-mb":  193459,
+                        "free-mb":  48967.32,
+                        "used-percent":  79.8
+                    }
+                ],
+    "collection-errors":  [
+
+                          ]
+}

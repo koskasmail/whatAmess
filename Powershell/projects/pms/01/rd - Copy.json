@@ -1,0 +1,8 @@
+    {
+  "title": "Server Monitor Dashboard",
+  "output": "C:\\01_playground\\PS\\dashboard.html",
+  "reports": [
+    { "label": "Main Workstation", "file": "C:\\01_playground\\PS\\i-KESSLER-YARON.json" },
+    { "label": "App Server", "file": "C:\\01_playground\\PS\\i-KESSLER-YARON.json" }
+  ]
+}
