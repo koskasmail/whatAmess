@@ -1,0 +1,17 @@
+{
+    "JobStartTime":  "2027-01-01T09:18:40",
+    "JobEndTime":  "2027-01-01T09:18:40",
+    "TestFileSizeMB":  100,
+    "Results":  [
+                    {
+                        "Name":  "Local C Drive",
+                        "Path":  "C:\\Temp",
+                        "Description":  "Primary NVMe SSD",
+                        "StartTime":  "2027-01-01T09:18:40.281",
+                        "EndTime":  "2027-01-01T09:18:40.641",
+                        "DurationSeconds":  0.3424,
+                        "WriteSpeedMBs":  292.06,
+                        "Status":  "Success"
+                    }
+                ]
+}
