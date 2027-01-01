@@ -1,0 +1,9 @@
+[
+    {
+      "Name": "Local C Drive",
+      "Path": "C:\\Temp",
+      "Description": "Primary NVMe SSD",
+      "Enabled": true
+    }
+  ]
+  
