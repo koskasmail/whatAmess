@@ -1,0 +1,21 @@
+[
+    {
+      "Name": "Local C Drive",
+      "Path": "C:\\Temp",
+      "Description": "Primary NVMe SSD",
+      "Enabled": true
+    },
+    {
+      "Name": "Network Share 1",
+      "Path": "\\\\ServerName\\SharedFolder",
+      "Description": "Main File Server (1Gbps)",
+      "Enabled": false
+    },
+    {
+      "Name": "Backup NAS",
+      "Path": "Z:\\Backups",
+      "Description": "Secondary Storage",
+      "Enabled": true
+    }
+  ]
+  
